@@ -8,13 +8,7 @@ French translations for the Bodhi Linux project :fr:
 
 *(Donner une étoile ou une contribution via PayPal est un geste très apprécié)*
 
-Merci.
-
-## The Team
-
-**Carla Sensa**: Long-time Enlightenment user and translation reviewer.
-
-**Philippe Jean Guillaumie** *aka batden, similar, dazibao, pourunmondesansgourou*: Long-time Enlightenment user, main contributor.
+*Merci.*
 
 ## In the Picture
 
